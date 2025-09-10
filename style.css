@@ -1,0 +1,1106 @@
+/* aik hi element kou agr element, id, class selector sy style kya gya hou tou sub sy phly id phr class phr element kou priority milti hai chahye id sy sb sy last mae kyun na kya hou lykn agr same selector hou tou priority srf aur srf last waly kou milti hai  */
+
+h6 {              /*asy hum ksi element kou select krty han  */
+    color: blue;
+    font-size: 20px;
+}
+#h2 {             /*asy hum ksi id kou select krty han  */
+    color: brown;
+    font-size: 25px;
+}
+.hdng {           /*asy hum ksi class kou select krty han  */
+    color: purple;
+    font-size: 30px;
+}
+
+#bg{              /*asy hum koe b back-ground color dae skty han */
+    background-color: blueviolet;
+}
+#bg1{              /*asy hum koe b back-ground image dae skty han */
+    background-image: url("/1.jpg");
+    background-repeat:no-repeat ;         /*agr background repeat nhi krna hai tou yh property use krty han*/
+    background-position: 10% 5% ;         /*agr background ki position deni hou yh property use krty first pae x-axis aur 2nd pae y axis value deni hoti hai*/
+    background-size: cover;         /*agr background ko repeat na krno hou aur background puri width aur height cover kry tou yh property use krty han cover lgany sy yh hota hai ky image kahin na kahin cut hota hai lykn contain sy image pura ata hai lykn ratio maintain krna parega div k wrna image puri div kou cover nhi krskta h contain ky lye div aur image k size equal hona chahye */
+    background-attachment:fixed;         /*agr background still hou aur content upar neechy horha hou tou yh property use krty han*/
+    background-attachment:fixed;         /*agr background still hou aur content upar neechy horha hou tou yh property use krty han*/
+    /* shorthand property of background aur is mae yh sub cheezain deni hoti han */
+    /* background: color url repeat attachment position; */
+}
+
+/* mutliple background mtlb pattern aur color dena hai */
+#bg2 {
+    background-color: yellow;
+    background-image: url("4.png");
+    background-size: cover;
+    background-repeat: no-repeat ;
+}
+/* mutliple background means 2 images at a timedena hai */
+#bg3 {
+    color:blueviolet;
+    background-color: yellow;
+    background-image: url("3.png"), url("2.png");
+    background-repeat: no-repeat ;
+    background-position: left top, right bottom;
+}
+
+/* border styling */
+#border {
+    border-style: solid groove double dotted ; /*yh property btati hai ky border k style kaisa hona chahye 1.top 2.right 3.left 4.bottom  agr top & bottom same and left & right same 1.top & bottom 2.left & right */
+    border-width:2px 5px; /*yh property btati hai ky border ktna mota hga same shortcut method jou upar border-style nae use huva hai is mae b use hoskta h   */
+    border-color: brown; /*yh property btati hai ky border color kia hga same shortcut method jou upar border-style nae use huva hai is mae b use hoskta h   */
+
+    /* shorthand method for border */
+    /* border: 5px solid black; */
+
+    /* one side b border dae skty han srf  */
+    /* border-top-style: solid ;
+    border-top-width: 2px ;
+    border-top-color: red ; */
+
+    /* border corner sy ktna curve hga yh border-radius property sy hota hai  */
+    border-radius: 20px 10px ;
+}
+
+#hw {                   /* height & width 2 trha sy dae skty han 1.px 2.%. % mae yh hota hai ky jo containing body hai mtlb jahan woh element moujood utna uska precent lae ga  */
+    background-color: darkblue;
+    color: black;
+    height: 500px; /*Box 500px ka hi hai, lekin andar kam content hai to khaali space bachi hui hai. */
+    width: 70%; /* is div k parent element body tou yh body k 70% lae ga ... Box hamesha 500px ka hai. Agar screen chhoti ho jaaye, phir bhi woh 500px hi rehega (screen se bahar nikal jayega)*/
+
+    /*max-width: 500px ;*/
+     /* yh responsive ky lye use hota hai iska mtlb hota hai ktna b bara hou lykn is sy bara na hou...itna bada ho sakta hai, lekin chhota bhi ho sakta hai.... Box maximum 500px tak hi hoga, lekin agar screen chhoti hai (jaise 300px), toh box apne aap chhota ho jaata ha.... max-width screen ke size ke hisaab se adjust hota hai, jabke width fix rehta hai... max k main mean hota div ki size 500px se zyada nahi hogi, lekin chhoti ho sakti hai*/
+
+    /*max-height: 300px ;*/ 
+    /*Box apne aap chhota ho gaya jitna content tha (fit ho gaya) ..itna lamba ho sakta hai, lekin chhota bhi ban sakta hai.*/
+
+    /* min-width: 200px ; */
+    /* yh responsive ky lye use hota hai iska mtlb hota hai ktna b chota hou lykn is sy chota na hou...itna chota ho sakta hai, lekin bara bhi ho sakta hai.... Box maximum 2000px tak hi hoga, lekin agar screen bari hai (jaise 1000px), toh box apne aap bara ho jaata ha.... max-width screen ke size ke hisaab se adjust hota hai, jabke width fix rehta hai... min k main mean hota div ki size 200px se kam nahi hogi, lekin bari ho sakti hai*/
+
+    /* min-height: 300px ; */
+    /* Box ki height kam se kam 300px hogi. Agar andar thoda content hai (sirf 1 line text) → box phir bhi 300px tall hoga. Agar content zyada hai → box bada ho jayega jitna content chahiye.Is sy chhota kabhi nahi hoga, lekin lamba ho sakta hai */
+}
+
+#pad {              /* padding content aur border ky beech k gap hota h*/ 
+    border: 1px solid brown;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    padding-left: 20%;
+    padding-right: 10%;
+
+    /* padding shorthand  */
+    /*padding: 25px;*/ /*all side contain equal padding*/
+    /*padding: 50px 30px;*/   /*1.top&bottom 2.left&right*/
+    /*padding: 25px 50px 30px 70px;*/   /*1.top 2.right 3.bottom 4.left*/
+}
+
+#mardiv{
+    border: 5px solid palevioletred
+}
+#mar {                      /* margin border aur dusry element ky beech k gap hota h.. margin collapse krta hai jsy aik element kou margin-bottom 20px aur dusry ko margin-top 50px den tou yh collapse kryega yani 70px gap nhi hga balky jsky pas zyda value hgi tou woh use hgi means 50px.. aur margin collapse srf top & bottom mae hota hai left&right mae nhi hota h */
+    
+    /* margin-top: 50px;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    margin-right: 10%; */
+    width: 200px;
+    margin: 20px auto;       /* for horizontally center ky lye use hota hai */
+
+     /* margin shorthand  */
+    /*margin: 25px;*/ /*all side contain equal margin*/
+    /*margin: 50px 30px;*/   /*1.top&bottom 2.left&right*/
+    /*margin: 25px 50px 30px 70px;*/   /*1.top 2.right 3.bottom 4.left*/
+}
+.marg {
+
+    border: 2px solid blueviolet;
+    padding: 25px 50px 30px 70px;
+}
+#col1 {
+    margin-bottom: 30px;
+
+}
+#col2 {
+    margin-top: 50px;
+}
+
+#text{                  /* is mae hum text ki sari properties dekhengy */
+    width: 500px;
+    border: 2px solid black;
+    /* color: darkgreen;
+    text-align: justify; */
+    /*direction: rtl;*/    /* yh urdu ya arabic ky text ky lye use hoti h */
+    text-decoration: underline;
+    text-transform: uppercase;
+    line-height: 30px;       /* text ki lines mae gap ky lye use hoti h */
+    text-indent: 50px;       /* text ki starting ktny gap sy krni h  */
+    /*letter-spacing: 10px;*/       /* hr letter ky beech k space  */
+    /*word-spacing: 10px;*/       /* hr word ky beech k space  */
+    /*white-space: pre;*/       /* browser mae extra space nhi dhikata hai html lykn is sy hu text ki spacing dhika skty han without using br tag aur no wrap krny aik hii line mae sara text ayega  */
+    /*word-wrap: break-word ; */       /* agr container sy bari word length hgi tou yh property use hoti h  */
+    /*writing-mode: vertical-lr;*/          /* by default hum horizontal lhkty han lykn is vertically b lkh skty han */
+
+
+
+}
+#shad {
+    font-size: 30px;
+    text-shadow: 5px 10px 5px red ;               /*1.horizontally ktna dour hga shadow 2.horizontally vertically ktna dour hga shadow 3.blur ktna hga  4.color kia hga*/
+}
+#text1{                  
+    width: 500px;
+    border: 2px solid black;    
+}
+#img1 {
+    
+    border: 1px solid red ;
+    vertical-align:middle;       /* yh ksi b element ko text ky beech mae align krskty han */
+}
+
+#linkstyle{
+    text-decoration: none;
+    font-size: 30px;
+}
+#linkstyle:link{
+    color: chartreuse;
+}
+#linkstyle:visited {
+    color: black;
+}
+#linkstyle:hover {                    /*remember that ky link aur visited always hover sy phly ayengy aur active always last mae ayega*/
+    color:maroon;  
+}
+#linkstyle:active {
+    color:hotpink;   
+    
+}
+
+@font-face {
+    font-family: GreatVibes-Regular  ;
+    src: url("fonts/GreatVibes-Regular.ttf");
+}        /*is trha downloaded font use krty han  */
+
+#hdng1 {
+    /*font-weight: normal;*/    /*text ktna mota ya patla hga*/
+    font-family: GreatVibes-Regular;
+}
+
+#para1 {
+    /* font-size: 30px ;
+    font-weight: bold;
+    font-style: italic;  */
+    /*font-variant: small-caps;*/ /* font size mae chota aur capital hjyega*/
+    font-family:"Qwitcher Grypen", cursive; /*TTF,OTF,WOFF yh teeno hr browser mae supported hota h */
+    /*font: italic small-caps bold 30px GreatVibes-Regular;*/ /*shorthand method*/ /*1.style 2.varient 3.font-weight 4.font-size 5.font-family*/
+}
+/* 
+ there are two types of units.
+  1.absolute units means jo ksi pae depend na hou aur woh yh han Cm, Mm, Inch, Px(1inch = 96px), Pt(1inch = 72pt), Pc(1pc = 12pt)
+  2.relative units means ksi aur cheez pae depend krta hai aur woh yh han 
+  Em(em is relative to the size of its direct parent) means agr parent ko 1em=20px dya hai tou woh dekhyega ky parents kou 1em dya hai aur child ko 2em dya hai tou woh multiply krlyega mtlb child k size 40px hjyega ,
+  Rem(rem is only relative to root(HTML tag) size) means agr htmltag ko fontsize 1rem=16px dya hai tou woh dekhyega ky html tag kou 16px dya hai aur child ko 2rem dya hai tou woh multiply krlyega mtlb child k size 32px hjyega chahye usky parent k koe b font size hou , 
+  Vh(1% of view port height) viewport k mtlb hai jahan html,css k content render hota hai tou vh k mtlb hota hai us browser k ktna part cover krna hga means 100 vh k mtlb poora browser ki height leni hgi , 
+  Vw(1% of view port width) viewport k mtlb hai jahan html,css k content render hota hai tou vw k mtlb hota hai us browser k ktna part cover krna hga means 100 vw k mtlb poora browser ki width leni hgi, 
+  %(relative to parent)*/
+
+  #unitparentabsolute {
+    border: 1px solid blue;
+    /* width: 10cm; */
+    /* width: 200mm; */
+    /* width: 5in; */
+    /* width: 500px; */
+    /* width: 500pt; */
+    /* width: 500pc; */
+
+  }
+  #unitparentrelative {
+    /* border: 1px solid red; */
+    /* width: 800px; */
+    /* height: 50vh;
+    width: 50vw; */
+    /* font-size: 30px; */
+    font-size: 4rem;
+  }
+
+  #unitchildrelative {
+    /* border: 1px solid purple;
+    width: 50%; */
+    /* font-size: 0.5em; */
+    font-size: 2rem;
+
+  }
+
+  #divcursor {
+    border: 1px solid #d84069 ;
+    cursor: col-resize;
+}
+
+#divimportant {   /*important tb use hota hai jb third party css code use kr rhy houn agr pura code khd lkha hai tou important use nhi krna hai*/
+    border: 1px solid cadetblue !important ;
+
+  }
+#divimportant {
+    border: 1px solid red ;
+
+  }
+
+#divboxshadow {
+    border: 1px solid forestgreen;
+    width: 500px;
+    background-color: yellowgreen;
+    margin: 50px;
+    padding: 30px;
+    box-shadow: 10px 10px 15px 3px gray, -10px -10px 15px 3px red; /*1.x-axis 2.y-axis 3.blur-radius 4.spread radius 5.color*/ /*agr andar ki trf shadow dena hai tou inset lgty han color ky bd */ /* aur multi shadow asy asy dety han jesy comma k use kr kr dya hai */
+}
+
+#opacityimg:hover {
+    opacity: 0.7;
+}
+
+#divopacity {
+    background-color: purple;
+    height: 200px;
+    width: 500px;
+    margin-bottom: 20px;
+    
+}
+#divopacity1 {
+    background-color: green;
+    height: 300px;
+    width: 200px;
+    margin-top: -100px;
+    opacity: 0.7;
+}
+
+#filterimg {
+    /* filter: blur(10px); */
+    /* filter: brightness(50%); */
+    /* filter: contrast(70%); */
+    /*filter: drop-shadow(8px 16px 5px red);*/  /*1.horizontal 2.vertical 3.blur 4.color */
+    /* filter: grayscale(80%); */
+    /* filter: hue-rotate(90deg); */
+    /* filter: invert(100%); */
+    /* filter: opacity(30%);
+    filter: saturate(30%);
+    filter: sepia(30%); */
+    filter: brightness(80), contrast(100%), blur(20%);
+}
+
+#imgsprite {   /* aik sath sari images hoti han aik hi pic mae tou hum srf image kra skty han is sy aur yh srf background image ky lye use hota h 10 choty choty alag images use kye han tou  10 br broswer handshake kryega server ky sath aur 10 choty images kou aik image mae convert krty han tou server kou ik br yh kam krna parta h tou is sy image lod time kam hjta hyh srf kb images mae hony chahye */
+    height: 80px;
+    background-image: url("sprite.png");
+    background-repeat: no-repeat;
+    background-position: 0px -200px;
+}
+
+#divgradientlinear { /* css mae 2 types ky gradient hoty han 1. linear gradient yh seedha seedha kam krta mtlb line line kam hta h 2. radial gradient yh circle kam krta hai mtlb radius bana kr ka mkrta hai*/
+    height: 500px;
+    border: 1px solid gray;
+    /* background-image: linear-gradient(green,blue,red);
+    background-image: linear-gradient(to right, green,blue,red);
+    background-image: linear-gradient(to bottom right, green,blue,red); */
+    background-image: linear-gradient(160deg, green,blue,red);
+    margin-bottom: 20px;
+}
+
+#divgradientradial {
+    height: 500px;
+    border: 1px solid gray;
+    /* background-image: radial-gradient(green,blue,red);
+    background-image: radial-gradient(circle, green,blue,red); */
+    background-image: radial-gradient(circle, green 20%,blue 30%,red 50%);
+
+}
+
+#divoverflow { /* yh overflow property tb kam ati h jb co ntent zyda hou container sy. yh srf block element pae lgta h. agr us block k height dengy tou */
+    background-color: whitesmoke;
+    border: 1px solid grey;
+    width: 500px ;
+    height: 300px;
+    /* overflow: hidden;
+    overflow: scroll;
+    overflow-x: hidden ;
+    overflow-y: scroll; */
+    overflow: auto;    /* is mae yh hota hai agr content ka mhga tou kch nhi hga lykn agr content zyda hga tou khd hii scroll br lae lega */
+    
+}
+
+textarea {
+    resize: none;
+}
+
+#resizediv {   /* yh resize property srf block element pae lgti h. us mae over flow ya tou scroll, hidden ya phr auto hona chahye lykn visible nhi hona nhi chahye  */
+    background-color: violet;
+    border: 1px solid green;
+    width: 500px ;
+    height: 300px;
+    overflow: auto;
+    resize: horizontal;
+    resize: vertical;
+    resize: both;
+
+}
+
+#ulcss {
+    list-style-type: circle;
+    list-style-type: none;
+    list-style-type: disc;
+    list-style-type: square;
+    list-style-image: url("/arrow.png");
+    list-style-position: inside;
+
+
+}
+
+#olcss {
+    list-style-type: lower-alpha;
+    list-style-type: lower-roman;
+    list-style-type: decimal-leading-zero;
+
+}
+
+.licss {
+    border: 1px solid black;
+}
+
+table {  /* is margin use nhi krty han*/
+    border: 1px solid black;
+    border-collapse: collapse;
+    /* border-collapse: separate ;
+    border-spacing: 15px 25px; */
+    empty-cells: hide;
+    table-layout: auto; /*auto mens khd adjust krta h better view ky lye  */
+    /*table-layout: fixed;*/ /*fixed means sbkou brabr rkhna h */
+    /* width: 300px; */
+    width: 100%;
+}
+caption {
+    border: 1px solid black;
+    caption-side: bottom;
+}
+tr { /* yh border nhi leta hai css ky through*/
+    border: 1px solid black;
+}
+th {
+    border: 1px solid black;
+    height: 30px;
+    padding: 15px;
+    text-align: right;
+}
+td {
+    border: 1px solid black;
+    height: 25px;
+    padding: 5px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+:root {          /*asy hum css mae variables banaty han jou var() function mae use krty han aur usko root lkh kr ky declare krty han iska use yh hai ky jahan smae color use use huva ya same css use huve hai tou agr bd mae change krna huva tou aik jaga change krny sy sb jaga change hjyega */
+    --primary-color: teal;
+    --btn-color:blueviolet;
+    --text-color:white;
+}
+#functiondiv {
+    background-color: var(--primary-color);
+    height: 200px;
+    width: calc(100% - 200px); /* is calc function k yh faida hai ky 100% width mae sy yh 200px minus krdyega lykn jb hum responsive mode mae check kryengy tou yh 200px fixed rahyega means kam nhi hga lykn jou 100% wala area area hai screen ky hisab sy kam zyda hota rahyega */
+}
+
+#functiontag {
+    text-decoration: none;
+    padding: 10px 30px;
+    margin: 20px;
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    
+}
+
+#boxsizingdiv1{
+    background-color: blueviolet;
+    width:600px;
+    height: 150px;
+    
+}
+#boxsizingdiv2{
+    background-color: chocolate;
+    width:600px;
+    height: 150px;
+    padding: 50px;
+    border: 10px solid black;
+    /* box-sizing: content-box; */ /*jesy humny box model prha tha ky content kou width aur height  milti hai aur agr padding ya margin ya border dengy tou woh container kou milti hai mtlb usky upar add krta h agr hum chahty han ky width aur height jou fix kya us sy brhy na balky us mae hi adjust hou tou phr hum box-sizing: border-box dae dety js sy hota yh hai ky container k size nhi brhta hai balky content k size chota hota h*/
+    box-sizing: border-box;
+}
+
+#green{
+    color: green;
+}
+#blue{
+    color: red;
+}
+#initial{
+   color: initial; /* initial means jou by default property hai woh lou*/
+}
+#inherit{
+   color: inherit; /*inherit means jou parent ki property hai woh lou*/
+}
+
+#objectfitimg {   /*yh forground image ky lye hai*/
+    border: 1px solid red;
+    width: 500px;
+    height: 400px;
+    object-fit: contain;
+    /* object-fit: fill;
+    object-fit: cover ; */
+    object-position: top center ;
+    object-position: top left ;
+}
+
+/*aik element k special state usko pseudo class khty han*/
+/*pseudo class aur pseudo element mae srf yh frq hai ky pseudo class mae aik colon hota hai aur pseudo element mae 2 colon*/
+li:first-child { /* yh tb kam ayega jb dynamic generate hrha hga aur chahty han yh highlight hou*/
+    color: red;
+}
+li:last-child {
+    color: green;
+}
+li:nth-child(4) {
+    color: blue;
+}
+li:nth-child(odd) {
+    color: plum;
+}
+li:nth-child(3n + 0) {   /*(an + b) a → gap (kitne interval par select karna hai),n → counter (0,1,2,3… automatic chalta rehta hai), b → starting point (kaha se shuru karna hai) Example 2: 2n + 1 , a = 2 (har 2nd element), b = 1 (start 1st se)
+Result: 1, 3, 5, 7...*/
+    color: brown;
+}
+li:nth-last-child(2) { 
+    color: #d84069;
+}
+input:focus {
+    border:5px solid red;
+}
+
+/*pseudo element mae aik specific portion ko style krty han  ya kch insert krty han css ky through */
+
+#pseudoel::first-letter {
+    font-size: 50px;
+    color: red;
+}
+#pseudoel::first-line {
+    font-size: 35px;
+    color: red;
+}
+#pseudoheading::before {
+      content:url("arrow.png")
+}
+#pseudoheading::after {
+      content:" added after"
+}
+::selection {
+    background: yellow;
+    color: red;
+}
+
+
+    /*block puri width leta hai lykn inline srf utni width leta hai jtni zarurat hai
+    block element 1.start with new line 2.full width 3.we apply width and height on it
+    inline element 1.not start with new line 2. it not takes full width 3.we don't apply width and height on it
+    inline-block element 1.not start with new line 2. it not takes full width 3.we apply width and height on it
+    none means  yh gayab hjta h*/
+
+#display1 {
+    border: 1px solid black;
+    width: 50%;
+    height: 100px;
+}
+#display2 {
+    border: 1px solid red;
+    width: 50%;
+    height: 100px;
+}
+#display3 {
+    border: 1px solid black;
+    width: 50%;
+    height: 100px;
+    display: inline;
+}
+#display4 {
+    border: 1px solid red;
+    width: 50%;
+    height: 100px;
+    display: inline;
+}
+#display5 {
+    border: 1px solid black;
+    width: 50%;
+    height: 100px;
+    display: none; /*yh apni jaga b chor deta hai aur gayab hjta hai*/
+}
+#display6 {
+    border: 1px solid black;
+    width: 50%;
+    height: 100px;
+    visibility: hidden; /*yh apni space occupy krta hai aur gayab hjta hai*/
+}
+#display7 {
+    border: 1px solid red;
+    width: 50%;
+    height: 100px;
+    display: inline-block;
+}
+
+/*1.static means (default) -normal flow
+
+2.relative is mae top,bottom,left,right kam krta h. wo element jo apni current position usky relative idhar udhar ghumta h js b element ko relative dengy tou woh apni jaga sy hatyega zarur lykn apni jaga pae ksi kou anay nhi dega top,bottom,left,right yh define na kren tou koe nhi hota h
+
+3.fixed is mae top,bottom,left,right kam krta h fixed viewport ky hisab sy hota mtlb change b krngy tou scroll nhi hga aur viewport ky hisab sy calculation start krta hai. fixed den tou yh apni jaga chor deta h srf top,bottom,left,right na den tou yh tou brabr wala element isky neechy ajata h lykn agr yh top,bottom,left,right define kren tbhi apni jaga sy hilayega agr nhi define kya tou apni jaga pae rahega lykn apni jaga zarur choryega magar jaga sy hilta nhi hai mtlb koe dusra element usky neechy ajayega 
+
+4.absolute is mae top,bottom,left,right kam krta h yh calculation start krta h apny parent pae lykn positioned parent pae. parent positioned tb hota hai jb us pae position ki property apply hou lykn woh position static na hou lykn agr koe postion parent nhi milta hai tou woh apny parent ky parent ky pass jata h lykn agr woh postioned element na huva tou body ky hisab sy position leta h absolute den tou yh apni jaga chor deta h srf top,bottom,left,right na den tou yh tou brabr wala element isky neechy ajata h lykn agr yh top,bottom,left,right define kren tbhi apni jaga sy hilayega agr nhi define kya tou apni jaga pae rahega lykn apni jaga zarur choryega magar jaga sy hilta nhi hai mtlb koe dusra element usky neechy ajayega */
+
+#parent1{
+    border: 1px solid red;
+    padding: 20px;
+    width: 50%;
+    margin: 100px;
+    position: relative;
+
+}
+#one{
+   width: 100px;
+   height: 100px; 
+   background-color: green;
+   display: inline-block;
+}
+#two {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    display: inline-block;
+    position: fixed;
+    bottom: 10px;
+    right:10px
+    /* position: absolute;
+    top: 0px;
+    left: 0px; */
+    /* position: relative;
+    top: 50px;
+    left: 50px; */
+} 
+#three{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    display: inline-block;
+}
+
+#parent2{
+    padding: 20px;
+    width: 50%;
+    margin: 100px;
+    position: relative;
+}
+#childone{
+   width: 100px;
+   height: 100px; 
+   background-color: green;
+   display: inline-block;
+   position: relative;
+   z-index: 2;
+
+}
+#childtwo {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    display: inline-block;
+    position: relative;
+    top: 50px;
+    left: -50px;
+    z-index: 3;  /*yh us pae kam kryega jski position absolute, relative ya fixed hou*/
+} 
+#childthree{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    display: inline-block;
+    position: relative;
+    top: 100px;
+    left: -100px;
+    z-index: 1;
+}
+
+/* ksi b element ko float dengy tou us sy left ya right move kr skty han*/
+.floatimg {
+    width: 100px;
+    height: auto;
+    padding: 10px;
+}
+#flimg1 {
+    float: right;
+
+}
+#flimg2{
+   float: left;
+}
+#nav {
+    background-color: darkslategrey;
+    list-style-type: none;
+    overflow: auto;
+
+}
+.navli {
+    color: white;
+    padding: 10px 15px;
+    float: left; /*agr li kou float dety han tou woh ul ky container sy bahir ajata jsky lye hum ul ko overflow ki property dety han */
+}
+#floatpara{
+    border: 1px solid red;
+    overflow: auto;
+    
+}
+#floatimage{
+ float: right;
+ width: 100px;
+ height: auto;
+}
+#floatimage1{
+ float: right;
+ clear: right; /*clear floated element pae b lag skta h aur non floated element pae b lg skta h mtlb jo b floated ya non floated element usky aap right mae nhi rh skty hou  */
+ width: 100px;
+ height: auto;
+}
+#content{
+    width: 70%;
+    background-color: green;
+    height: 200px;
+    float: left;
+}
+#sidebar{
+    width: 30%;
+    background-color: indianred;
+    height: 150px;
+    float: left;
+}
+#footer{
+    background-color: yellowgreen;
+    clear: both;
+}
+
+/*2d transform sy ksi b cheez ko move, rotate, scale ya skip kr skty hou yh inline ky sath kam nhi krta yh srf block aur inline block ky sath kam krta helement ki display property change krky usky sath lga skty han  */
+#wrapper{
+    padding: 20px;
+    margin: 100px;
+    background-color: yellow;
+    transform: matrix(1,-0.2,0,1,0,0);
+}
+#wrappera {
+    text-decoration: none;
+    background-color: lightcoral;
+    padding: 10px 20px;
+    color: white;
+    display: inline-block;
+    /* transform: skew(20deg, 10deg); */
+    /* transform: rotate(20deg);
+    transform-origin: 0% 100%; */
+    /*transform: matrix(scaleX(),skewY(),skewX(),scaleY(),translateX(),translateY());*/ /*transform mae rotate na lkh kr matrix lkh skty han yh matrix k pattern h*/
+    /* transform: matrix(1,-0.5,0,1,0,0); */
+}
+#wrappera:hover {
+    /*transform: translate(50px, 50px);*/ /*translate means aap usko uski jaga sy ktna dur bhejna ,hilana chahty hou*/
+    transform:rotate(-20deg);
+    /*transform: scale(0.2,0.3);*/ /*1 waly integer kou current width sy multiply kr rhy han..  waly integer kou current height sy multiply kr rhy han*/
+}
+
+
+    /* 3d k mtlb hota h z-axis mtlb depth. perspective k mtlb hai ksi b object kou aap ktny distance sy dekh rhy hou perspective origin k mtlb h ks angle sy dekh rhy hou  */
+#cover3d {
+    border: 2px solid red;
+    height: 200px;
+    width: 200px;
+    margin: 150px;
+    
+}
+#content3d {
+    background-color: yellowgreen;
+    height: 200px;
+    width: 200px;
+    /*transform: perspective(300px) rotate3d(50,50,50,20deg);*/ /*1.x-axis 2.y-axis 3.z-axis 4.ks angle sy rotate krna hai*/
+    transform: perspective(300px) translate3d(50px,50px,50px); /*1.x-axis 2.y-axis 3.z-axis*/
+
+}
+
+    /* jb b ksi element ki koe proprty change hoti h ksi state pae jsy ky hover pae tou woh jhatky sy hota h usko slow krna aur as a animation krna usko khty han transition  */
+
+    #transitiondiv1 {
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        margin: 100px;
+        transition-property: width, background-color;
+        transition-duration: 1s;
+        transition-delay: 500ms; /*ktny time bd tranisition start hou*/
+        transition-timing-function: ease ; /*mtlb start fast hpou aur end hou tou slow ya iska opposite startaur end slow hou aur beech mae fast hou*/
+        /* transition: property, duration, timing-function, delay; shorthand method hai yh */
+    }
+    #transitiondiv1:hover{
+        background-color: yellowgreen;
+        width: 200px;
+    }
+
+
+        /* element ko without javascript use ky bagair animate kr skty han yh CSS3 k function h . is mae hum aik key frame define krty han*/
+    @keyframes changecolor{
+        /* from {
+            background-color: red ;
+        }
+        to {
+            background-color: yellow;
+        } */
+         /* best yh h ky percentage mae lkhen */
+        /* 0% {
+            background-color: red ;
+        }
+        25% {
+            width: 300px; ;
+        }
+        50% {
+            background-color: orange ;
+        }
+        75% {
+            width: 200px; ;
+        }
+        100% {
+            background-color: yellow;
+        } */
+         0% {
+            background-color: red ;
+            border-radius:0%;
+        }
+         10% {
+            background-color: blueviolet ;
+            border-radius:10%;
+        }
+         20% {
+            background-color: blue ;
+            border-radius:20%;
+        }
+         30% {
+            background-color: gold ;
+            border-radius:30%;
+        }
+         40% {
+            background-color: olive ;
+            border-radius:40%;
+        }
+         50% {
+            background-color: orange ;
+            border-radius:50%;
+        }
+         60% {
+            background-color: cornflowerblue ;
+            border-radius:40%;
+        }
+         70% {
+            background-color: brown ;
+            border-radius:30%;
+        }
+         80% {
+            background-color: red ;
+            border-radius:20%;
+        }
+         90% {
+            background-color: chartreuse ;
+            border-radius:10%;
+        }
+         100% {
+            background-color: darkmagenta ;
+            border-radius:0%;
+        }
+
+    }
+    #animate {
+        background-color: red;
+        height: 200px;
+        width: 300px;
+        animation-name: changecolor ; /*js element pae animation lgani hoti tou us  animation-name ki proprty dety han aur woh nae use krty han jo keyframes mae lkha hou */
+        animation-duration: 2s;
+        animation-delay: 2s;
+        animation-iteration-count: infinite ; /* mtlb ktni mrtaba krwana hai*/
+        animation-direction: reverse ;
+        animation-timing-function: linear;
+    }
+
+    @media screen {
+        #printp {
+            font-size: 20px;
+        }
+    }
+
+    @media print {
+        #printp {
+            font-size: 30px;
+        }
+        #printimg {
+            display: none;
+        }
+        #printdiv {
+            width: 50%;
+        }
+    }
+
+    #mediadiv1 {
+        width: 70%;
+        float: left;
+        background-color: lawngreen;
+    }
+    #mediadiv2 {
+        width: 30%;
+        float: left;
+        background-color: rosybrown;
+    }
+    .mediah1 {
+        font-size: 80px;
+    }
+
+    @media screen and (max-width:768px) {
+        #mediadiv1 {
+            width: 50%;
+        }
+        #mediadiv2 {
+            width: 50%;
+        }
+
+    }
+    @media screen and (max-width:400px) {
+        #mediadiv1 {
+            width: 100%;
+        }
+        #mediadiv2 {
+            width: 100%;
+            color: white;
+            background-color: black;
+        }
+
+    }
+
+
+        /* images aur videos kou responsive k easy tareeqa yh hai   */
+        /* framework for responsive 
+        boot strap  -> too heavy 
+        skeleton css-> too light
+        puyre css ->
+        fondation css*/
+    
+    .image {
+        width: 100%;
+        height: auto;
+    }
+    .video{
+        width: 100%;
+        height: auto;
+    }
+
+    /* advance selector */
+
+    /* li {
+        color: red;    ///yh element selector h///
+    } */
+    /* #advanceid{
+        color: red;   ///yh id selector h///
+    } */
+    /* .advanceclass {
+        color: red;      ///yh class selector h///
+    } */
+    /* a:hover {
+        color: red;     ///yh pseudo class h///
+    } */
+    /* p::first-line {
+        color: red;    ///yh pseudo element h///   
+    } */
+    /* a[href="https://www.youtube.com"]{
+        color: red;                ///yh attribute selector hai///
+    } */
+    /* * {
+        border: 1px solid red;   ///yh universal selector h yh debug aur testing ky lye use hota h ///
+    } */
+
+         /*Descendant combinator selector (Child at any stage)*/
+    /* #advancediv a{
+        color: red;
+        
+        }  */
+        /*child combinator selector (Direct child)*/
+     /* #advancediv > a{
+        color: red;
+    } */
+      /*Adjacent combinator selector (right after sibling)*/
+    /* #advancediv + a{
+        color: red;
+    } */
+
+      /*General sibling combinator selector (all sibling)*/
+    /* #advancediv ~  a{
+        color: red;
+    } */
+      /*Add Selector*/
+    /* h1,p,a {
+        color: blue;
+    } */
+
+    
+        /* specificity in css */
+        /* 
+        10,000 point to !important
+        1000 to inline 
+        100 to id
+        10 to class, attribute or pseudo-class
+        1 for element selector & pseudo-elements
+        0 to universal selector */
+
+        /* multiple column in css */
+    #multiplecolumn{
+        column-count: 3;
+        column-gap: 50px;
+        /* column-rule-style: solid;
+        column-rule-width: 1px;
+        column-rule-color: blueviolet; */
+        column-rule: 1px solid blueviolet;
+        column-width: 300px ;
+    }
+    #columnh1 {
+        column-span: all;   /*is sy heading puri width lae gi aur column mae nhi ayegi*/
+        
+    }
+
+    
+        /* flexbox */
+    .flex-container{
+        background-color: indianred;
+        height: 400px;
+        display: flex;
+        /* flex-direction: row;
+        flex-direction: row-reverse;
+        flex-direction: column;
+        flex-direction: column-reverse; */
+        /* flex-wrap: nowrap; */
+        /* flex-wrap: wrap; */
+        /* flex-wrap: wrap-reverse; */
+        /*flex-flow: row wrap;*/ /*yh shorthand h direction aur wrap k*/
+        /*justify-content: center;  */   /*yh horizontal kam krta h*/
+        /*justify-content: flex-start;
+        justify-content: flex-end;
+        justify-content: space-around;
+        justify-content: space-between;*/
+        /* align-items: stretch; */
+         /* align-items: center; */
+        /* align-items: flex-end;*/ 
+        /* align-items: flex-start;   */
+        /*align-content: stretch ; */   /*yh vertical kam krta h*/
+        /* align-content: space-between ;    
+        align-content: space-around ;    
+        align-content: flex-start;    
+        align-content: flex-end;     */
+    }
+    .flex-child {
+        background-color: wheat;
+        margin: 20px;
+        padding: 20px;
+        width: 100px;
+        text-align: center;
+        
+    }
+    #flexchild1{
+        /*order: 2;*/ /*jska parent flex hou uska order change krskty han*/
+        /*flex-grow: 1;*/ /*iska mtlb hai agr is row mae extra space hai tou sb brabr lae lou is ratio mae mtlb extra space bacha hai tou kon ktna grow kryga*/
+        /*flex-shrink: 3;*/ /*mtlb jb space na hou tou konsy item ko zyda kam krna hai*/
+        align-self: flex-start;  /*Agar Flexbox container use kar rahi ho (display: flex;)
+                                 toh uske andar har ek child item apni alignment set kar sakta hai cross-axis (vertical ya horizontal, flex-direction ke hisaab se) ke upar.*/
+    }
+    #flexchild2{
+        /* order: 3; */
+        /* flex-grow: 2; */
+        /* flex-shrink: 3; */
+        /*flex-basis: 300px;*/  /*mtlb initial width ktna h*/
+        align-self: center;
+    }
+    #flexchild3{
+        /* order: 1; */
+        /* flex-grow: 4; */
+        /* flex-shrink: 0; */
+        align-self: flex-end;
+    }
+
+    
+        /* D/f b/w flexbox and grid
+        flexbox basically aik row mae hota h jb tk flex-wrap lgayen woh dusri row mae jata h yh one dimensional h aur agr hum ksi cheez k width set krty han tou aik direction mae krty han aur agr height set kya tou woh aik row mae height set hga aur jb grid mae krty han to 2 row and 2 columns combine krty han grid two dimensional h
+        grid work for 2 dimensional alignment
+        flexbox is good for space distribution
+        vertical column aur horizontal row*/
+
+    .grid-container {
+        background-color: indianred;
+        /* height: 400px; */
+        padding: 20px;
+        display: grid; /*yh full width leta h*/
+        /*display: inline-grid;*/ /*yh chota hjyega jtna space hai utna hii lega mtlb content ky size pae depend krta hai*/
+        /*grid-template-columns: 200px 400px auto;*/ /*mtlb ktny columns mae divide hga*/
+        /*grid-template-columns: auto auto auto;*/ /*yh teeno brabr distribute hjyengy*/
+        /*grid-template-columns: auto 50% auto;*/ /*yh beech wala 50% baqi donu mae distribute hjyengy*/
+        /* grid-template-columns: 200px 300px 200px;  */
+        /*grid-template-rows: 100px 200px auto;*/ /*yh height set krta hai*/
+        /*grid-column-gap: 10px;*/ /*yh column gap set krta hai*/
+        /*grid-row-gap: 10px;*/ /*yh row gap krta hai*/
+        /*justify-content: start ;*/  /*agr grid-template-columns dya aur space bacha akhir mae tou is set krty han horizontally */
+        /* justify-content: end; 
+        justify-content: center; 
+        justify-content: space-around; 
+        justify-content: space-between;  */
+        /* justify-content: space-evenly;  */
+        /*align-content: start;*/ /*extra height nhi lega*/
+        /* align-content: end;
+        align-content: center;
+        justify-content: space-around; 
+        justify-content: space-between;  */
+        /* justify-content: space-evenly; */
+        grid-template-areas:
+        'header header header header header header '
+        'menu main main main right right'
+        'menu footer footer footer footer footer';
+        grid-gap:10px;
+    }
+    .grid-item {
+        background-color: wheat;
+        border: 1px solid black;
+        padding: 20px;
+        font-size: 40px;
+        text-align: center;
+    }
+    /* #grid1 {
+        /*grid-column-start: 1; /*yh do box ko merge krta hai*/
+        /*grid-column-end: 3;*/
+        /*grid-column: 1/3;*/ /*yh merge krny k short hand h asy b lkhty han 1 / span 2 */
+        /* grid-row-start: 1;
+        grid-row-end: 4;
+        grid-row: 1/ span 3; */
+    /* } */
+    
+    /* #grid5 { */
+        /*grid-area: 1/2/4/5;*/  /*1.start row line 2.start column line 3.end row line 4.end column line*/
+        /* grid-area:1/2/span 2/span 3; */
+     /* } */
+    
+    #grid1{
+        grid-area: header;
+       
+    }
+    #grid2{
+        grid-area: menu;
+    }
+    #grid3{
+        grid-area: main;
+    }
+    #grid4{
+        grid-area: right;
+    }
+    #grid5{
+        grid-area: footer;
+    }
